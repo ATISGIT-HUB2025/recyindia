@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <title>RecyIndia</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo.png" />
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+
+    <!-- Animation CSS -->
+    <link rel="stylesheet" href="assets/css/animate.css" />
+
+    <!-- Tabler Icon CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css"
+    />
+
+    <!-- Fontawesome Icon CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/dist/boxicons.js"
+      integrity="sha512-Dm5UxqUSgNd93XG7eseoOrScyM1BVs65GrwmavP0D0DujOA8mjiBfyj71wmI2VQZKnnZQsSWWsxDKNiQIqk8sQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <!-- select CSS -->
+    <link rel="stylesheet" href="assets/plugins/select2/css/select2.min.css" />
+
+    <!-- Owlcarousel CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+
+    <!-- Mobile CSS-->
+    <link
+      rel="stylesheet"
+      href="assets/plugins/intltelinput/css/intlTelInput.css"
+    />
+    <link rel="stylesheet" href="assets/plugins/intltelinput/css/demo.css" />
+
+    <!-- Feather CSS -->
+    <link rel="stylesheet" href="assets/css/feather.css" />
+
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header header-new">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg header-nav">
+          <div class="navbar-header">
+            <a id="mobile_btn" href="javascript:void(0);">
+              <span class="bar-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>
+            </a>
+            <a
+              href="index.html"
+              class="navbar-brand logo d-lg-flex align-items-center gap-2"
+            >
+              <img src="assets/img/logo.png" class="img-fluid" alt="Logo" />
+            </a>
+            <a href="index.html" class="navbar-brand logo-small">
+              <img src="assets/img/logo.png" class="img-fluid" alt="Logo" />
+            </a>
+          </div>
+          <div class="main-menu-wrapper">
+            <div class="menu-header">
+              <a href="index.html" class="menu-logo">
+                <div class="d-flex align-items-center gap-2">
+                  <img
+                    src="assets/img/logo.png"
+                    class="img-fluid"
+                    alt="Logo"
+                    width="50"
+                  />
+                </div>
+              </a>
+              <a id="menu_close" class="menu-close" href="javascript:void(0);">
+                <i class="fas fa-times"></i
+              ></a>
+            </div>
+            <ul class="main-nav align-items-lg-center">
+              <li class="active">
+                <a href="index.html">Home </a>
+              </li>
+              <li class="">
+                <a href="about-us.html">About Us </a>
+              </li>
+              <li class="">
+                <a href="services.html">Services </a>
+              </li>
+
+              <li class="">
+                <a href="contact-us.html">Contact Us </a>
+              </li>
+
+              <li class="nav-item d-sm-none">
+                <a class="nav-link" href="login.html">SignIn</a>
+              </li>
+              <li class="nav-item d-sm-none">
+                <a class="nav-link" href="user-dashboard.html">Customers</a>
+              </li>
+              <li class="nav-item d-sm-none">
+                <a
+                  class="nav-link btn btn-linear-primary"
+                  href="become-vendor.html"
+                  >Become a Vendor</a
+                >
+              </li>
+            </ul>
+          </div>
+          <ul class="nav header-navbar-rht">
+            <li class="nav-item pe-1">
+              <a class="nav-link btn btn-light" href="login.html"
+                ><i class="ti ti-lock me-2"></i> SignIn</a
+              >
+            </li>
+            <li class="nav-item pe-1">
+              <a class="nav-link btn btn-light" href="user-dashboard.html"
+                ><i class="ti ti-user me-2"></i> Customer</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-linear-primary"
+                href="become-vendor.html"
+                ><i class="ti ti-user-filled me-2"></i>Become a Vendor</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- /Header -->
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-bar text-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 col-12">
+            <h2 class="breadcrumb-title mb-2">Wallet</h2>
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb justify-content-center mb-0">
+                <li class="breadcrumb-item">
+                  <a href="index.html"><i class="ti ti-home-2"></i></a>
+                </li>
+                <li class="breadcrumb-item">Customer</li>
+                <li class="breadcrumb-item active" aria-current="page">
+                  Wallet
+                </li>
+              </ol>
+            </nav>
+          </div>
+        </div>
+        <div class="breadcrumb-bg">
+          <img
+            src="assets/img/bg/breadcrumb-bg-01.png"
+            class="breadcrumb-bg-1"
+            alt="Img"
+          />
+          <img
+            src="assets/img/bg/breadcrumb-bg-02.png"
+            class="breadcrumb-bg-2"
+            alt="Img"
+          />
+        </div>
+      </div>
+    </div>
+    <!-- /Breadcrumb -->
+
+    <!-- Page Wrapper -->
+    <div class="page-wrapper">
+      <div class="content">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div
+              class="col-xl-3 col-lg-4 theiaStickySidebar"
+              style="
+                position: relative;
+                overflow: visible;
+                box-sizing: border-box;
+                min-height: 1px;
+              "
+            >
+              <div
+                class="theiaStickySidebar"
+                style="
+                  padding-top: 0px;
+                  padding-bottom: 1px;
+                  position: static;
+                  transform: none;
+                  left: 149.5px;
+                  top: 0px;
+                "
+              >
+                <div class="card user-sidebar mb-4 mb-lg-0">
+                  <div class="card-header user-sidebar-header mb-4">
+                    <div
+                      class="d-flex justify-content-center align-items-center flex-column"
+                    >
+                      <span class="user rounded-circle avatar avatar-xxl mb-2">
+                        <img
+                          src="assets/img/profiles/avatar-01.jpg"
+                          class="img-fluid rounded-circle"
+                          alt="Img"
+                        />
+                      </span>
+                      <h6 class="mb-2">Suraj Jamdade</h6>
+                      <p class="fs-14">suraj@gmail.com</p>
+                    </div>
+                  </div>
+                  <div class="card-body user-sidebar-body p-0">
+                    <ul>
+                      <li class="mb-4">
+                        <a
+                          href="user-dashboard.html"
+                          class="d-flex align-items-center"
+                        >
+                          <i class="ti ti-layout-grid me-2"></i>
+                          Dashboard
+                        </a>
+                      </li>
+                      <li class="mb-4">
+                        <a
+                          href="user-booking-list.html"
+                          class="d-flex align-items-center"
+                        >
+                          <i class="ti ti-device-mobile me-2"></i>
+                          Bookings
+                        </a>
+                      </li>
+                      <li class="mb-4">
+                        <a
+                          href="customer-wallet.html"
+                          class="d-flex align-items-center active"
+                        >
+                          <i class="ti ti-wallet me-2"></i>
+                          Wallet
+                        </a>
+                      </li>
+                      <li class="mb-4">
+                        <a
+                          href="customer-reviews.html"
+                          class="d-flex align-items-center"
+                        >
+                          <i class="ti ti-star me-2"></i>
+                          Reviews
+                        </a>
+                      </li>
+                      <li class="mb-4">
+                        <a
+                          href="account-settings.html"
+                          class="d-flex align-items-center"
+                        >
+                          <i class="ti ti-settings me-2"></i>
+                          Settings
+                        </a>
+                      </li>
+
+                      <li class="mb-0">
+                        <a href="login.html" class="d-flex align-items-center">
+                          <i class="ti ti-logout me-2"></i>
+                          Logout
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div
+                  class="resize-sensor"
+                  style="
+                    position: absolute;
+                    inset: 0px;
+                    overflow: hidden;
+                    z-index: -1;
+                    visibility: hidden;
+                  "
+                >
+                  <div
+                    class="resize-sensor-expand"
+                    style="
+                      position: absolute;
+                      left: 0;
+                      top: 0;
+                      right: 0;
+                      bottom: 0;
+                      overflow: hidden;
+                      z-index: -1;
+                      visibility: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        left: 0px;
+                        top: 0px;
+                        transition: all;
+                        width: 340px;
+                        height: 715px;
+                      "
+                    ></div>
+                  </div>
+                  <div
+                    class="resize-sensor-shrink"
+                    style="
+                      position: absolute;
+                      left: 0;
+                      top: 0;
+                      right: 0;
+                      bottom: 0;
+                      overflow: hidden;
+                      z-index: -1;
+                      visibility: hidden;
+                    "
+                  >
+                    <div
+                      style="
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        transition: 0s;
+                        width: 200%;
+                        height: 200%;
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-9 col-lg-8">
+              <div
+                class="d-flex justify-content-between align-items-center flex-wrap mb-4"
+              >
+                <h4>Wallet</h4>
+                <div>
+                  <a
+                    href="javascript:void(0);"
+                    class="btn btn-dark btn-sm d-flex align-items-center"
+                    data-bs-toggle="modal"
+                    data-bs-target="#add-wallet"
+                    ><i class="ti ti-square-rounded-plus me-1"></i>Add Wallet</a
+                  >
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-lg col-md-3">
+                  <div class="card p-3">
+                    <div class="d-flex align-items-center">
+                      <div class="me-3">
+                        <span
+                          class="wallet-icon bg-gray rounded-circle d-flex align-items-center justify-content-center"
+                          ><i class="ti ti-wallet"></i
+                        ></span>
+                      </div>
+                      <div>
+                        <span class="fs-13 text-gray text-truncate"
+                          >Wallet Balance</span
+                        >
+                        <h6 class="fs-18">₹ 3510.4</h6>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg col-md-3">
+                  <div class="card p-3">
+                    <div class="d-flex align-items-center">
+                      <div class="me-3">
+                        <span
+                          class="wallet-icon bg-gray rounded-circle d-flex align-items-center justify-content-center"
+                          ><i class="ti ti-wallet"></i
+                        ></span>
+                      </div>
+                      <div>
+                        <span class="fs-13 text-gray">Total Credit</span>
+                        <h6 class="fs-18">₹ 590.40</h6>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg col-md-3">
+                  <div class="card p-3">
+                    <div class="d-flex align-items-center">
+                      <div class="me-3">
+                        <span
+                          class="wallet-icon bg-gray rounded-circle d-flex align-items-center justify-content-center"
+                          ><i class="ti ti-wallet"></i
+                        ></span>
+                      </div>
+                      <div>
+                        <span class="fs-13 text-gray">Total Debit</span>
+                        <h6 class="fs-18">₹ 2,288.04</h6>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <h6>Wallet Transactions</h6>
+              </div>
+              <div class="row">
+                <div class="col-12">
+                  <div class="table-resposnive border">
+                    <table class="table mb-0">
+                      <thead class="thead-light">
+                        <tr>
+                          <th>Type</th>
+                          <th>Amount</th>
+                          <th>Date</th>
+                          <th>Payment Type</th>
+                          <th>Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><p class="fs-14">Wallet Topup</p></td>
+                          <td>
+                            <span class="text-success">+₹ 80</span>
+                          </td>
+                          <td>
+                            <p class="text-gray fs-14">07 Aug 2025 11:22:51</p>
+                          </td>
+                          <td><p class="fs-14">Paypal</p></td>
+                          <td>
+                            <span class="badge badge-success-100"
+                              >Completed</span
+                            >
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex">
+                  <p>Show</p>
+                  <div class="dropdown mx-2">
+                    <a
+                      href="javascript:void(0);"
+                      class="dropdown-toggle bg-light-600"
+                      data-bs-toggle="dropdown"
+                      >07</a
+                    >
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a href="javascript:void(0);" class="dropdown-item"
+                          >1</a
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                  <p>entries</p>
+                </div>
+                <nav aria-label="Page navigation">
+                  <ul
+                    class="paginations d-flex justify-content-center align-items-center"
+                  >
+                    <li class="me-3">1 - 07 of 10</li>
+                    <li class="page-item me-2">
+                      <a
+                        class="page-link-1 active d-flex justify-content-center align-items-center"
+                        href="javascript:void(0);"
+                        >1</a
+                      >
+                    </li>
+                    <li class="page-item me-2">
+                      <a
+                        class="page-link-1 d-flex justify-content-center align-items-center"
+                        href="javascript:void(0);"
+                        >2</a
+                      >
+                    </li>
+                    <li class="page-item">
+                      <a
+                        class="page-link-1 d-flex justify-content-center align-items-center"
+                        href="javascript:void(0);"
+                        >3</a
+                      >
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /Page Wrapper -->
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6 col-xl-3">
+              <div class="footer-widget">
+                <h5 class="mb-4">Ouick Links</h5>
+                <ul class="footer-menu">
+                  <li>
+                    <a href="index.html">Home</a>
+                  </li>
+                  <li>
+                    <a href="about-us.html">About Us</a>
+                  </li>
+                  <li>
+                    <a href="services.html">Services</a>
+                  </li>
+                  <li>
+                    <a href="blog.html">Blog</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <div class="footer-widget">
+                <h5 class="mb-4">Support</h5>
+                <ul class="footer-menu">
+                  <li>
+                    <a href="help-center.html">Help center</a>
+                  </li>
+                  <li>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                  </li>
+                  <li>
+                    <a href="terms-condition.html">Terms and Conditions</a>
+                  </li>
+                  <li>
+                    <a href="disclaimer.html">Disclaimer</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6 col-xl-2">
+              <div class="footer-widget">
+                <h5 class="mb-4">For Vendor</h5>
+                <ul class="footer-menu">
+                  <li>
+                    <a href="vendor-policy.html">Vendor Policy</a>
+                  </li>
+
+                  <li>
+                    <a href="faq.html">Faq’s</a>
+                  </li>
+                  <li>
+                    <a href="contact-us.html">Contact Us</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-12 col-xl-4">
+              <div class="footer-widget">
+                <div class="d-flex align-items-center flex-wrap">
+                  <h6 class="fs-14 fw-normal me-2 mb-3">Download Our App</h6>
+                  <div>
+                    <a href="">
+                      <img
+                        src="assets/img/icons/app-store.svg"
+                        class="me-2"
+                        alt="img"
+                      />
+                    </a>
+                    <a href="">
+                      <img
+                        src="assets/img/icons/goolge-play.svg"
+                        class="me-2"
+                        alt="img"
+                      />
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="d-flex align-items-center justify-content-between flex-wrap mt-3"
+          >
+            <ul class="social-icon mb-3">
+              <li>
+                <a href="javascript:void(0);"
+                  ><img src="assets/img/icons/fb.svg" class="img" alt="icon"
+                /></a>
+              </li>
+              <li>
+                <a href="javascript:void(0);"
+                  ><img
+                    src="assets/img/icons/instagram.svg"
+                    class="img"
+                    alt="icon"
+                /></a>
+              </li>
+              <li>
+                <a href="javascript:void(0);"
+                  ><img
+                    src="assets/img/icons/twitter.svg"
+                    class="img"
+                    alt="icon"
+                /></a>
+              </li>
+              <li>
+                <a href="javascript:void(0);"
+                  ><img
+                    src="assets/img/icons/whatsapp.svg"
+                    class="img"
+                    alt="icon"
+                /></a>
+              </li>
+              <li>
+                <a href="javascript:void(0);"
+                  ><img
+                    src="assets/img/icons/youtube.svg"
+                    class="img"
+                    alt="icon"
+                /></a>
+              </li>
+              <li>
+                <a href="javascript:void(0);"
+                  ><img
+                    src="assets/img/icons/linkedin.svg"
+                    class="img"
+                    alt="icon"
+                /></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-12">
+              <div
+                class="d-flex align-items-center justify-content-between flex-wrap"
+              >
+                <p class="mb-2">
+                  Copyright &copy; 2025 - All Rights Reserved RecyIndia
+                </p>
+                <ul class="menu-links mb-2">
+                  <li>
+                    <a href="terms-condition.html"> Terms and Conditions</a>
+                  </li>
+                  <li>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /Footer Bottom -->
+    </footer>
+    <!-- /Footer -->
+
+    <!-- Jquery JS -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Sticky Sidebar JS -->
+    <script src="assets/plugins/theia-sticky-sidebar/ResizeSensor.js"></script>
+    <script src="assets/plugins/theia-sticky-sidebar/theia-sticky-sidebar.js"></script>
+
+    <!-- Wow JS -->
+    <script src="assets/js/wow.min.js"></script>
+
+    <!-- select JS -->
+    <script src="assets/plugins/select2/js/select2.min.js"></script>
+
+    <!-- Owlcarousel Js -->
+    <script src="assets/plugins/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- counterup JS -->
+    <script src="assets/js/cursor.js"></script>
+
+    <!-- Script JS -->
+    <script src="assets/js/script.js"></script>
+    <script
+      src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js"
+      data-cf-settings="c57317ddcdcc1532ef8a5f54-|49"
+      defer
+    ></script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+      integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+      data-cf-beacon='{"rayId":"97a5d7677ce13d26","serverTiming":{"name":{"cfExtPri":true,"cfEdge":true,"cfOrigin":true,"cfL4":true,"cfSpeedBrain":true,"cfCacheStatus":true}},"version":"2025.8.0","token":"3ca157e612a14eccbb30cf6db6691c29"}'
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
