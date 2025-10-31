@@ -161,22 +161,25 @@
 
     <!-- Hero Section -->
     <section class="hero-section" id="home">
-      <div class="hero-content position-relative overflow-hidden">
+      <div class="hero-content position-relative overflow-hidden pt-5 pb-3">
         <div class="container">
           <div class="row align-items-center">
-            <div class="col-lg-7">
+            <div class="col-lg-6">
               <div
-                class="wow fadeInUp"
+                class="wow fadeInUp animated"
                 data-wow-duration="1s"
                 data-wow-delay=".25s"
+                style="
+                  visibility: visible;
+                  animation-duration: 1s;
+                  animation-delay: 0.25s;
+                "
               >
-                <p class="mb-1">
-                  👋 Welcome To
-                  <span class="text-primary fw-bold">RecyIndia</span>
-                </p>
                 <h1 class="mb-2">
-                  Recycling Today for a Greener Future.
-                  <span class="typed" data-type-text="Carpenters"></span>
+                  From Waste to Worth — Across Every Product.
+                  <span class="typed" data-type-text="Carpenters"
+                    >Carpender</span
+                  ><span class="ityped-cursor">|</span>
                 </h1>
                 <p class="mb-3 sub-title">
                   We can connect you to the right Service, first time and every
@@ -189,16 +192,11 @@
                         <span class="input-group-text px-1"
                           ><i class="ti ti-search"></i
                         ></span>
-                        <select name="" class="form-select form-control" id="">
-                          <option value="">Select Service</option>
-                          <option value="1">B2B</option>
-                          <option value="2">Ambulance</option>
-                          <option value="3">Carpenters</option>
-                          <option value="4">Plumber</option>
-                          <option value="5">Electrician</option>
-                          <option value="6">Mechanic</option>
-                          <option value="7">Painter</option>
-                        </select>
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Search for product"
+                        />
                       </div>
                       <div class="input-group mb-2">
                         <span class="input-group-text px-1"
@@ -212,10 +210,10 @@
                       </div>
                       <div class="mb-2">
                         <a
-                          href="services.html"
+                          href="search.html"
                           class="btn btn-linear-primary d-inline-flex align-items-center w-100"
                         >
-                          <i class="ti ti-search me-2"></i>
+                          <i class="feather-search me-2"></i>
                           Search
                         </a>
                       </div>
@@ -227,130 +225,43 @@
                     class="shape-06 round-animate"
                   />
                 </div>
-              </div>
-            </div>
-            <div class="col-lg-5">
-              <div
-                class="wow fadeInUp p-4 mt-3"
-                data-wow-duration="1s"
-                data-wow-delay=".25s"
-              >
-                <div
-                  class="service-item wow fadeInUp animated"
-                  data-wow-delay="0.2s"
-                  style="visibility: visible; animation-delay: 0.2s"
-                >
-                  <div class="service-img">
-                    <div
-                      class="img-slider owl-carousel nav-center owl-loaded owl-drag"
-                    >
-                      <div class="owl-stage-outer">
-                        <div
-                          class="owl-stage"
-                          style="
-                            transform: translate3d(-1520px, 0px, 0px);
-                            transition: 2s;
-                            width: 2660px;
-                          "
-                        >
-                          <div
-                            class="owl-item cloned"
-                            style="width: 356px; margin-right: 24px"
-                          >
-                            <div class="slide-images">
-                              <a href="services.html">
-                                <div style="width: 100%; height: 200px">
-                                  <img
-                                    src="assets/img/services/1.png"
-                                    class="img-fluid"
-                                    alt="img"
-                                    width="100"
-                                    style="width: 100%; height: 100%"
-                                  />
-                                </div>
-                              </a>
-                            </div>
-                          </div>
 
-                          <div
-                            class="owl-item cloned"
-                            style="width: 356px; margin-right: 24px"
-                          >
-                            <div class="slide-images">
-                              <a href="services.html">
-                                <div style="width: 100%; height: 200px">
-                                  <img
-                                    src="assets/img/services/2.jpg"
-                                    class="img-fluid"
-                                    alt="img"
-                                    width="100"
-                                    style="width: 100%; height: 100%"
-                                  />
-                                </div>
-                              </a>
-                            </div>
-                          </div>
-
-                          <div
-                            class="owl-item cloned"
-                            style="width: 356px; margin-right: 24px"
-                          >
-                            <div class="slide-images">
-                              <a href="services.html">
-                                <div style="width: 100%; height: 200px">
-                                  <img
-                                    src="assets/img/services/3.jpg"
-                                    class="img-fluid"
-                                    alt="img"
-                                    width="100"
-                                    style="width: 100%; height: 100%"
-                                  />
-                                </div>
-                              </a>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                <div class="d-flex align-items-center flex-wrap banner-info">
+                  <div class="d-flex align-items-center me-4 mt-4">
+                    <img src="assets/img/icons/success-01.svg" alt="icon" />
+                    <div class="ms-2">
+                      <h6>215,292 +</h6>
+                      <p>Verified Providers</p>
                     </div>
-                    <div class="trend-icon">
-                      <span class="bg-success">
-                        <img src="assets/img/logo.png" alt="logo" width="20" />
-                      </span>
+                  </div>
+                  <div class="d-flex align-items-center me-4 mt-4">
+                    <img src="assets/img/icons/success-02.svg" alt="icon" />
+                    <div class="ms-2">
+                      <h6>90,000+</h6>
+                      <p>Total Products</p>
+                    </div>
+                  </div>
+                  <div class="d-flex align-items-center me-4 mt-4">
+                    <img src="assets/img/icons/success-03.svg" alt="icon" />
+                    <div class="ms-2">
+                      <h6>2,390,968</h6>
+                      <p>Total Category</p>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div class="hero-image">
-          <div
-            class="d-inline-flex bg-white p-2 rounded align-items-center shape-02 floating-x"
-          >
-            <span class="me-2"
-              ><img src="assets/img/icons/tick-banner.svg" alt=""
-            /></span>
-            <p class="fs-12 text-dark mb-0 mx-3">Download App</p>
-            <i class="ti ti-border-edge"></i>
-            <div>
-              <a href="">
+            <div class="col-lg-6">
+              <div style="width: 100%; height: 300px">
                 <img
-                  src="assets/img/icons/app-store.svg"
-                  class="me-2"
+                  src="assets/img/logo.png"
                   alt="img"
+                  class="img-fluid animation-float"
+                  style="width: 100%; height: 100%; object-fit: contain"
                 />
-              </a>
-              <a href="">
-                <img
-                  src="assets/img/icons/goolge-play.svg"
-                  class="me-2"
-                  alt="img"
-                />
-              </a>
+              </div>
             </div>
           </div>
-          <img src="assets/img/bg/bg-04.svg" alt="img" class="shape-04" />
-          <img src="assets/img/bg/bg-05.svg" alt="img" class="shape-05" />
         </div>
       </div>
     </section>
@@ -656,216 +567,626 @@
     </section>
     <!-- /Category Section -->
 
-    <!-- Service Section -->
+    <!-- products Section -->
     <section class="section service-section">
       <div class="container">
         <div class="row justify-content-center">
-          <div class="col-lg-6 text-center wow fadeInUp" data-wow-delay="0.2s">
+          <div
+            class="col-lg-6 text-center wow fadeInUp animated"
+            data-wow-delay="0.2s"
+            style="visibility: visible; animation-delay: 0.2s"
+          >
             <div class="section-header text-center">
               <h2 class="mb-1">
                 Our Featured <span class="text-linear-primary">Products</span>
               </h2>
               <p class="sub-title">
-                Highlighted services that bring you the best value and
-                convenience.
+                Each listing is designed to be clear and concise, providing
+                customers
               </p>
             </div>
           </div>
         </div>
-        <div class="service-slider owl-carousel nav-center">
-          <div class="feature-widget">
-            <div class="feature-img">
-              <a href="services.html">
-                <img
-                  src="assets/img/services/2.jpg"
-                  class="img-fluid"
-                  alt="img"
-                />
-              </a>
-            </div>
-            <div class="feature-icon">
-              <span>
-                <img src="assets/img/category/12.png" alt="img" />
-              </span>
-              <div class="feature-title">
-                <h5>Biomedical waste</h5>
-                <p>10 Products</p>
+        <div class="service-slider owl-carousel nav-center owl-loaded owl-drag">
+          <div class="owl-stage-outer">
+            <div
+              class="owl-stage"
+              style="
+                transform: translate3d(-880px, 0px, 0px);
+                transition: 2s;
+                width: 2201px;
+              "
+            >
+              <!-- item 1 -->
+              <div
+                class="owl-item"
+                style="width: 416.007px; margin-right: 24px"
+              >
+                <div
+                  class="service-item wow fadeInUp animated"
+                  data-wow-delay="0.2s"
+                  style="visibility: visible; animation-delay: 0.2s"
+                >
+                  <div class="service-img">
+                    <div
+                      class="img-slider owl-carousel nav-center owl-loaded owl-drag"
+                    >
+                      <div class="owl-stage-outer">
+                        <div
+                          class="owl-stage"
+                          style="
+                            transform: translate3d(-880px, 0px, 0px);
+                            transition: all;
+                            width: 3081px;
+                          "
+                        >
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/2.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/4.png"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/3.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service-content">
+                    <h6 class="text-truncate mb-1">
+                      <a href="product-list.html">Toothbrushes</a>
+                    </h6>
+                    <div
+                      class="d-flex align-items-center justify-content-between"
+                    >
+                      <p class="fw-medium fs-14 mb-0">
+                        Products starts at
+                        <span class="text-primary">₹200.00</span>
+                      </p>
+                      <span class="d-inline-flex align-items-center fs-14"
+                        ><i class="ti ti-star-filled text-warning me-1"></i
+                        >4.5</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- item 2 -->
+              <div
+                class="owl-item"
+                style="width: 416.007px; margin-right: 24px"
+              >
+                <div
+                  class="service-item wow fadeInUp animated"
+                  data-wow-delay="0.2s"
+                  style="visibility: visible; animation-delay: 0.2s"
+                >
+                  <div class="service-img">
+                    <div
+                      class="img-slider owl-carousel nav-center owl-loaded owl-drag"
+                    >
+                      <div class="owl-stage-outer">
+                        <div
+                          class="owl-stage"
+                          style="
+                            transform: translate3d(-880px, 0px, 0px);
+                            transition: all;
+                            width: 3081px;
+                          "
+                        >
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/7.avif"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/6.webp"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/5.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service-content">
+                    <h6 class="text-truncate mb-1">
+                      <a href="product-list.html">Recycled Carpets</a>
+                    </h6>
+                    <div
+                      class="d-flex align-items-center justify-content-between"
+                    >
+                      <p class="fw-medium fs-14 mb-0">
+                        Products starts at
+                        <span class="text-primary">₹500.00</span>
+                      </p>
+                      <span class="d-inline-flex align-items-center fs-14"
+                        ><i class="ti ti-star-filled text-warning me-1"></i
+                        >4.5</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- item 3 -->
+              <div
+                class="owl-item"
+                style="width: 416.007px; margin-right: 24px"
+              >
+                <div
+                  class="service-item wow fadeInUp animated"
+                  data-wow-delay="0.2s"
+                  style="visibility: visible; animation-delay: 0.2s"
+                >
+                  <div class="service-img">
+                    <div
+                      class="img-slider owl-carousel nav-center owl-loaded owl-drag"
+                    >
+                      <div class="owl-stage-outer">
+                        <div
+                          class="owl-stage"
+                          style="
+                            transform: translate3d(-880px, 0px, 0px);
+                            transition: all;
+                            width: 3081px;
+                          "
+                        >
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/8.avif"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/9.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/10.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service-content">
+                    <h6 class="text-truncate mb-1">
+                      <a href="product-list.html">Recycled Shoes</a>
+                    </h6>
+                    <div
+                      class="d-flex align-items-center justify-content-between"
+                    >
+                      <p class="fw-medium fs-14 mb-0">
+                        Products starts at
+                        <span class="text-primary">₹500.00</span>
+                      </p>
+                      <span class="d-inline-flex align-items-center fs-14"
+                        ><i class="ti ti-star-filled text-warning me-1"></i
+                        >4.5</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- item 3 -->
+              <div
+                class="owl-item"
+                style="width: 416.007px; margin-right: 24px"
+              >
+                <div
+                  class="service-item wow fadeInUp animated"
+                  data-wow-delay="0.2s"
+                  style="visibility: visible; animation-delay: 0.2s"
+                >
+                  <div class="service-img">
+                    <div
+                      class="img-slider owl-carousel nav-center owl-loaded owl-drag"
+                    >
+                      <div class="owl-stage-outer">
+                        <div
+                          class="owl-stage"
+                          style="
+                            transform: translate3d(-880px, 0px, 0px);
+                            transition: all;
+                            width: 3081px;
+                          "
+                        >
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/11.webp"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/12.webp"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/13.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service-content">
+                    <h6 class="text-truncate mb-1">
+                      <a href="product-list.html">Recycled Furniture</a>
+                    </h6>
+                    <div
+                      class="d-flex align-items-center justify-content-between"
+                    >
+                      <p class="fw-medium fs-14 mb-0">
+                        Products starts at
+                        <span class="text-primary">₹1200.00</span>
+                      </p>
+                      <span class="d-inline-flex align-items-center fs-14"
+                        ><i class="ti ti-star-filled text-warning me-1"></i
+                        >4.5</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- item 3 -->
+              <div
+                class="owl-item"
+                style="width: 416.007px; margin-right: 24px"
+              >
+                <div
+                  class="service-item wow fadeInUp animated"
+                  data-wow-delay="0.2s"
+                  style="visibility: visible; animation-delay: 0.2s"
+                >
+                  <div class="service-img">
+                    <div
+                      class="img-slider owl-carousel nav-center owl-loaded owl-drag"
+                    >
+                      <div class="owl-stage-outer">
+                        <div
+                          class="owl-stage"
+                          style="
+                            transform: translate3d(-880px, 0px, 0px);
+                            transition: all;
+                            width: 3081px;
+                          "
+                        >
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/14.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+
+                          <div
+                            class="owl-item"
+                            style="width: 416.003px; margin-right: 24px"
+                          >
+                            <div class="slide-images">
+                              <a href="product-list.html">
+                                <div style="width: 100%; height: 200px">
+                                  <img
+                                    src="assets/img/products/15.jpg"
+                                    class="img-fluid"
+                                    alt="img"
+                                    style="
+                                      width: 100%;
+                                      height: 100%;
+                                      object-fit: cover;
+                                    "
+                                  />
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="service-content">
+                    <h6 class="text-truncate mb-1">
+                      <a href="product-list.html">Recycled Gas bottles</a>
+                    </h6>
+                    <div
+                      class="d-flex align-items-center justify-content-between"
+                    >
+                      <p class="fw-medium fs-14 mb-0">
+                        Products starts at
+                        <span class="text-primary">₹800.00</span>
+                      </p>
+                      <span class="d-inline-flex align-items-center fs-14"
+                        ><i class="ti ti-star-filled text-warning me-1"></i
+                        >4.5</span
+                      >
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-
-          <div class="feature-widget">
-            <div class="feature-img">
-              <a href="services.html">
-                <img
-                  src="assets/img/services/1.png"
-                  class="img-fluid"
-                  alt="img"
-                />
-              </a>
-            </div>
-            <div class="feature-icon">
-              <span>
-                <img src="assets/img/category/8.png" alt="img" />
-              </span>
-              <div class="feature-title">
-                <h5>Plastic bottles</h5>
-                <p>98900 Products</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="feature-widget">
-            <div class="feature-img">
-              <a href="services.html">
-                <img
-                  src="assets/img/services/3.jpg"
-                  class="img-fluid"
-                  alt="img"
-                />
-              </a>
-            </div>
-            <div class="feature-icon">
-              <span>
-                <img src="assets/img/category/7.png" alt="img" />
-              </span>
-              <div class="feature-title">
-                <h5>Paper Wastage</h5>
-                <p>5467 Products</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="feature-widget">
-            <div class="feature-img">
-              <a href="services.html">
-                <img
-                  src="assets/img/services/4.jpg"
-                  class="img-fluid"
-                  alt="img"
-                />
-              </a>
-            </div>
-            <div class="feature-icon">
-              <span>
-                <img src="assets/img/category/11.png" alt="img" />
-              </span>
-              <div class="feature-title">
-                <h5>Aluminum Wastage</h5>
-                <p>10 Products</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="feature-widget">
-            <div class="feature-img">
-              <a href="services.html">
-                <img
-                  src="assets/img/services/5.jpg"
-                  class="img-fluid"
-                  alt="img"
-                />
-              </a>
-            </div>
-            <div class="feature-icon">
-              <span>
-                <img src="assets/img/category/10.png" alt="img" />
-              </span>
-              <div class="feature-title">
-                <h5>Wastage Oil</h5>
-                <p>1000 Products</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="feature-widget">
-            <div class="feature-img">
-              <a href="services.html">
-                <img
-                  src="assets/img/services/6.jpg"
-                  class="img-fluid"
-                  alt="img"
-                />
-              </a>
-            </div>
-            <div class="feature-icon">
-              <span>
-                <img src="assets/img/category/2.png" alt="img" />
-              </span>
-              <div class="feature-title">
-                <h5>Computer Wastage</h5>
-                <p>2345 Products</p>
-              </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12">
+            <div
+              class="text-center wow fadeInUp animated"
+              data-wow-delay="0.2s"
+              style="visibility: visible; animation-delay: 0.2s"
+            >
+              <a href="product-list.html" class="btn btn-dark"
+                >View All<i class="ti ti-arrow-right ms-2"></i
+              ></a>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <!-- /Service Section -->
+    <!-- /products Section -->
 
     <!-- work Section -->
-    <section class="section">
+    <section class="section business-section">
       <div class="container">
-        <div class="row">
-          <div class="col-md-12 text-center">
-            <div class="section-header text-center">
-              <h2 class="mb-1">
-                How it <span class="text-linear-primary">Works</span>
+        <div class="row align-items-center bg-01">
+          <div
+            class="col-md-6 wow fadeInUp animated"
+            data-wow-delay="0.2s"
+            style="visibility: visible; animation-delay: 0.2s"
+          >
+            <div class="section-header mb-md-0 mb-4">
+              <h2 class="display-4">
+                Empowering a Sustainable Shift
+                <span class="text-linear-primary">From Petrol to Biogas.</span>
               </h2>
-              <p class="sub-title">
-                Follow a few simple steps to book your service with ease.
+              <p class="text-dark">
+                We are committed to driving the transition toward cleaner,
+                renewable energy by promoting the use of biogas as an
+                eco-friendly alternative to petrol. Our vision is to reduce
+                carbon emissions, minimize waste, and create a circular energy
+                economy that benefits both people and the planet. By
+                transforming organic waste into valuable fuel, we’re not just
+                replacing fossil energy — we’re building a sustainable future
+                powered by innovation, responsibility, and green energy
+                solutions.
               </p>
+              <a href="about-us.html" class="btn btn-linear-primary"
+                ><i class="ti ti-user-filled me-2"></i>Join Us</a
+              >
             </div>
           </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-            <div class="works-eights-main">
-              <div class="works-eights-img">
-                <img src="assets/img/bg/1.png" alt="image" width="100" />
-                <div class="works-eights-arrow">
-                  <img
-                    src="assets/img/icons/arrow-eight-1.svg"
-                    class="w-auto"
-                    alt="image"
-                  />
-                </div>
-              </div>
-              <p>Select Product</p>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-            <div class="works-eights-main">
-              <div class="works-eights-img">
-                <img src="assets/img/bg/2.png" alt="image" width="100" />
-                <div class="works-eights-arrow works-eights-arrow-two">
-                  <img
-                    src="assets/img/icons/arrow-eight-2.svg"
-                    class="w-auto"
-                    alt="image"
-                  />
-                </div>
-              </div>
-              <p>Book & product</p>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-            <div class="works-eights-main">
-              <div class="works-eights-img">
-                <img src="assets/img/bg/3.png" alt="image" width="100" />
-                <div class="works-eights-arrow">
-                  <img src="assets/img/icons/arrow-eight-1.svg" alt="image" />
-                </div>
-              </div>
-              <p>Pay Securely</p>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
-            <div class="works-eights-main">
-              <div class="works-eights-img">
-                <img src="assets/img/bg/4.png" alt="image" width="100" />
-              </div>
-              <p>Get Product & Enjoy</p>
+          <div
+            class="col-md-6 text-md-end wow fadeInUp animated"
+            data-wow-delay="0.2s"
+            style="visibility: visible; animation-delay: 0.2s"
+          >
+            <div class="business-img">
+              <img src="assets/img/about/3.jpg" class="img-fluid" alt="img" />
             </div>
           </div>
         </div>

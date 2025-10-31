@@ -15463,7 +15463,7 @@ body.mini-sidebar.expand-menu .sidebar .sidebar-menu > ul li a i {
   content: "";
   width: 423px;
   height: 100%;
-  background: url("../img/bg/business-bg.png");
+  background: url("../img/bg/bg-wave.png");
   background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
@@ -35955,3 +35955,47 @@ span.select2-container.select2-container--default.select2-container--open {
 }
 
 /*# sourceMappingURL=style.css.map */
+
+
+
+
+ .counter {
+      display: inline-flex;
+      align-items: center;
+      background-color: #e6e8f0;
+      border-radius: 8px;
+      padding: 4px 6px;
+      gap: 6px;
+      font-family: 'Arial', sans-serif;
+    }
+
+    .counter button {
+      background: none;
+      border: none;
+      color: #6c6f84;
+      font-size: 18px;
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .counter button:hover {
+      background-color: rgba(0, 0, 0, 0.05);
+    }
+
+    .counter input {
+      width: 40px;
+      text-align: center;
+      border: none;
+      background: #fff;
+      border-radius: 6px;
+      font-size: 16px;
+      color: #333;
+      padding: 4px 0;
+    }
+
+    .counter input:focus {
+      outline: none;
+    }
